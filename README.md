@@ -1,2 +1,11 @@
-# ai-ml-portfolio
-AI/ML Engineer portfolio by Asror — real-world ML and AI engineering projects: LLM-powered AI agents with tool use, GPT-style transformers built from scratch, LLM fine-tuning with LoRA, Uzbek-language NLP, and applied AI for business. Built with PyTorch &amp; Hugging Face. Each project includes code and results.
+# AI/ML Engineer Portfolio
+
+Hi, I'm Asror — an AI/ML engineer and Machine Learning instructor based in Tashkent, Uzbekistan.
+
+This repository collects my machine learning and AI engineering projects: from
+building transformer models from scratch and fine-tuning large language models,
+to developing AI agents that use tools and automate real tasks, and NLP tools
+for the Uzbek language.
+
+**Focus areas:** AI Agents · LLMs · Deep Learning · NLP · Fine-tuning (LoRA) · Applied AI
+**Stack:** Python · PyTorch · Hugging Face · LangChain / LangGraph · Google Colab

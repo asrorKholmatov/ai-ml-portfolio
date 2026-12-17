@@ -15,13 +15,16 @@ for the Uzbek language.
 ### 🚗 [Avto Narx — Used Car Price Prediction for Uzbekistan](https://github.com/asrorKholmatov/avto-narx)
 
 End-to-end ML project on **62,784 car listings** scraped from OLX.uz: data collection → cleaning → EDA →
-feature engineering → model comparison → REST API → research paper.
+feature engineering → model comparison → REST API → research paper → live web app.
+
+🌐 **Live demo:** https://avto-narx.netlify.app
 
 - Compared **HistGradientBoosting (scikit-learn)**, **XGBoost** and a **PyTorch entity-embedding neural network**
   under the same leakage-free train / validation / test protocol
 - Best model (XGBoost) on the held-out test set: **MAE $2,104 · median error 13.1% · R² 0.922**
 - Error analysis by price segment and brand, permutation feature importance
 - **FastAPI** service with price ranges (80% / 50%), input validation, batch endpoint, web form, pytest suite and **Docker**
+- Static web app on **Netlify**: the XGBoost pipeline is exported to JSON and runs in the browser (JavaScript), matching the Python model to the dollar
 - 📄 [Paper (PDF)](https://github.com/asrorKholmatov/avto-narx/blob/main/paper/paper.pdf)
 
 **Stack:** pandas · scikit-learn · XGBoost · PyTorch · FastAPI · Docker
